@@ -5,7 +5,7 @@
       "filename": "filter",
       "id": "filter",
       "package": "adguard",
-      "sha256": "8fd61907e26301c3134044d62a51bafc13ebb8efa8ea308e4c16f9cd9fd4dd9f",
+      "sha256": "5d4294ec2193791e133f670612d8257c6f3051fe41d568ed8c7798ea2b97c8e6",
       "src": "https://adguardteam.github.io/HostlistsRegistry/assets/filter_1.txt",
       "verified": false
     },
@@ -21,7 +21,7 @@
       "filename": "ipv4.txt",
       "id": "ipv4",
       "package": "cn",
-      "sha256": "19f7da4d7ec69a696866650227a4f00f001d9c18dc1a52b244fce2c4fa219a3e",
+      "sha256": "0e20dfc9b4000a65a60613f81259414208534432a69afbc5b32985baa3911093",
       "src": "https://raw.githubusercontent.com/misakaio/chnroutes2/master/chnroutes.txt",
       "verified": false
     },
@@ -29,7 +29,7 @@
       "filename": "ipv6.txt",
       "id": "ipv6",
       "package": "cn",
-      "sha256": "149c1227b848764228dfeaa1ab7b31e9d582fde39f70a55ce9dff5aa61a5b3ac",
+      "sha256": "4176f312d34a010f90c9e58223f93ddae3dc8819bb84cab20ddee4d4cbe9a136",
       "src": "https://raw.githubusercontent.com/gaoyifan/china-operator-ip/ip-lists/china6.txt",
       "verified": false
     },
@@ -37,7 +37,7 @@
       "filename": "list",
       "id": "list",
       "package": "rpglist",
-      "sha256": "5971a449d2d61496389a9767668c56a58e3a320b1b99c0e5244ab11b8b1d2a04",
+      "sha256": "df0912f84ab0a98fd512ecc9bc9a395ba3033389cf460cad262719cc1f609d9f",
       "src": "https://github.com/yxnan/block-l4d2-rpg-servers/releases/download/latest/rpglist.json",
       "verified": false
     },
@@ -45,7 +45,7 @@
       "filename": "dlc.dat",
       "id": "dlc",
       "package": "v2ray",
-      "sha256": "b5aab90aeb07df4b1248a1c2a77917b43580d6542e490c287b952c699b484a32",
+      "sha256": "f271ad5f9782d1674f076b3675e2e9a7128a2e91ae9111e4103d97d706a432b2",
       "src": "https://github.com/v2fly/domain-list-community/releases/latest/download/dlc.dat",
       "verified": false
     },
@@ -53,7 +53,7 @@
       "filename": "geosite.dat",
       "id": "geosite",
       "package": "v2ray",
-      "sha256": "94e6f902cfa9d4d70ebf3c0138d9cc24175b51885c490cb673ee54f5e1b6ce6f",
+      "sha256": "65ce12cab5027d4cdc96df194315d3ab819af47ebf071430ae9f283b88561d93",
       "src": "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/latest/download/geosite.dat",
       "verified": false
     },

@@ -3,14 +3,14 @@
     {
       "package": "adguard",
       "path": "domain/adguard-dns-filter.srs",
-      "sha256": "e9ce9ab75e6ad653664753955e580ddeebd0424362c67c0f53d2619e9e3d295e",
-      "size": 1726678
+      "sha256": "99be7403141eb3eb9b4e19e2086bd667ed869cea86994a5f359d09edb14c1d08",
+      "size": 1766745
     },
     {
       "package": "adguard",
       "path": "domain/adguard-dns-filter.txt",
-      "sha256": "8fd61907e26301c3134044d62a51bafc13ebb8efa8ea308e4c16f9cd9fd4dd9f",
-      "size": 4685815
+      "sha256": "5d4294ec2193791e133f670612d8257c6f3051fe41d568ed8c7798ea2b97c8e6",
+      "size": 4800016
     },
     {
       "package": "awavenue",
@@ -27,14 +27,14 @@
     {
       "package": "v2ray",
       "path": "domain/category-ads-all.json",
-      "sha256": "023e92a0d19308c414a00292eaeb8fda03c1dd829a74d959483913644ef06600",
-      "size": 6441369
+      "sha256": "0b3abaeeb8644f704a7e145f325f33301982b232b536d389ec7bf35cea0e0f01",
+      "size": 6569060
     },
     {
       "package": "v2ray",
       "path": "domain/category-ads-all.srs",
-      "sha256": "6e04fbe872f897c0546a7d648c2b76e51331c3a5aaf182778a694185ad290d94",
-      "size": 1768117
+      "sha256": "5c2114f81ba4d4f47dea67d788cd366515b731caa245615b7715664cf50536f6",
+      "size": 1803199
     },
     {
       "package": "v2ray",
@@ -51,26 +51,26 @@
     {
       "package": "v2ray",
       "path": "domain/geolocation-!cn.json",
-      "sha256": "3a07bfba8c9ce99e7200a6b5216c340d4f92279feaccc11f1825671181edfdc5",
-      "size": 623315
+      "sha256": "e07764aae724351c4ff0736bf1d1b70556daa1c8adbf294af2f5e17d2c883f9f",
+      "size": 623833
     },
     {
       "package": "v2ray",
       "path": "domain/geolocation-!cn.srs",
-      "sha256": "f46e89fd7a99f904f3ccba234771a4e75738fa5603c728cac5cb6e2007be5777",
-      "size": 148328
+      "sha256": "de0de1d2336a4bf8d1eabf93b8e3474e75ee701965ed451bbbb6860d5bc2b9ce",
+      "size": 148539
     },
     {
       "package": "v2ray",
       "path": "domain/geolocation-cn.json",
-      "sha256": "58d011dcd72d5048a0c6c787d77875ceb76caf6e98ddb1b0b5773e502a5044ff",
-      "size": 190634
+      "sha256": "8f52fcfdbc50b19311df6d706366d09d581e6ad817df02fd0e7476822ef2f8d7",
+      "size": 190700
     },
     {
       "package": "v2ray",
       "path": "domain/geolocation-cn.srs",
-      "sha256": "76d6985070861ff99c7f69da1c7a6eb862364707ddf416f19f5fecee9b853839",
-      "size": 40914
+      "sha256": "42e758aa1ef8921985ab7fcff1fa021e13ca66e066ec530ec362343807bfc05a",
+      "size": 40917
     },
     {
       "package": "v2ray",
@@ -87,26 +87,26 @@
     {
       "package": "cn",
       "path": "ip/cn.json",
-      "sha256": "2a5802909b1db0978053c4668e9519da7a85247c48a9e844390936a2163802ed",
-      "size": 198528
+      "sha256": "790cd2d84744abfca57fa598a47a94a3b324caa4a3ae57a91a9e721ed9d73493",
+      "size": 198172
     },
     {
       "package": "cn",
       "path": "ip/cn.srs",
-      "sha256": "9bc90b78371b4656258fde59fd3739d840eeaa5f7e31b63fc46843bf379433b4",
-      "size": 27504
+      "sha256": "e1dcff84a459409cdeac3529f6bfd05416607253d913ffe11a95aa148718a17c",
+      "size": 27494
     },
     {
       "package": "rpglist",
       "path": "ip/l4d2-rpglist.json",
-      "sha256": "acc759a59cf1bed2981b2b8155453f945cdae73ce61ba03c4b1d6a5401733e78",
-      "size": 1017
+      "sha256": "d28f97465e23a2d870b1c6c864fd9309cc3a61a02568c555fbf0714bcbb47f0a",
+      "size": 1019
     },
     {
       "package": "rpglist",
       "path": "ip/l4d2-rpglist.srs",
-      "sha256": "30ab47d759877ceef34dc3b444317201e35f75046c0f49b840b4d288c838390b",
-      "size": 196
+      "sha256": "e256abc4dd2c11ed557e12d90141fc50fe0502ff3967d92f0636240684ed600b",
+      "size": 192
     }
   ],
   "schema": 1
