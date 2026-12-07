@@ -3,38 +3,38 @@
     {
       "package": "adguard",
       "path": "domain/adguard-dns-filter.srs",
-      "sha256": "99be7403141eb3eb9b4e19e2086bd667ed869cea86994a5f359d09edb14c1d08",
-      "size": 1766745
+      "sha256": "39822a0c123e6d694ba30d15c886182999f41cc64235c9c3893fe40dc987b238",
+      "size": 1793626
     },
     {
       "package": "adguard",
       "path": "domain/adguard-dns-filter.txt",
-      "sha256": "5d4294ec2193791e133f670612d8257c6f3051fe41d568ed8c7798ea2b97c8e6",
-      "size": 4800016
+      "sha256": "6939cbb6f2e7d45eff119d25b98e3b115e249677c7cadfc7773617316f4187b5",
+      "size": 4875638
     },
     {
       "package": "awavenue",
       "path": "domain/awavenue-ads-rule.srs",
-      "sha256": "ec950c1224b290110362a357e43b40daee9f709f7cd220629b60c3bba88adccb",
-      "size": 9188
+      "sha256": "33a51eaa8b3971aa03d3c7f8e8c05c66a31dc38512655fb1e55f6fc5d5014365",
+      "size": 9215
     },
     {
       "package": "awavenue",
       "path": "domain/awavenue-ads-rule.txt",
-      "sha256": "9c7204be5180e33ed97d2f7b8dc9fc1b61e6aabdaafa149ed9165636294f7f7b",
-      "size": 23771
+      "sha256": "a49cc55c3f4e446b0cbb486914c231317261b93be3d8f1b38bb45d3a85f3ee5c",
+      "size": 23775
     },
     {
       "package": "v2ray",
       "path": "domain/category-ads-all.json",
-      "sha256": "0b3abaeeb8644f704a7e145f325f33301982b232b536d389ec7bf35cea0e0f01",
-      "size": 6569060
+      "sha256": "24d26c9bc7531f926f87d6e0a715eefad5ec025c595b0294ad03381f3d2beb04",
+      "size": 6703629
     },
     {
       "package": "v2ray",
       "path": "domain/category-ads-all.srs",
-      "sha256": "5c2114f81ba4d4f47dea67d788cd366515b731caa245615b7715664cf50536f6",
-      "size": 1803199
+      "sha256": "8642fb06eb732772e8ecc836c44410b0d27ff209695f5a52ec41c67a3c44be15",
+      "size": 1839734
     },
     {
       "package": "v2ray",
@@ -51,26 +51,26 @@
     {
       "package": "v2ray",
       "path": "domain/geolocation-!cn.json",
-      "sha256": "e07764aae724351c4ff0736bf1d1b70556daa1c8adbf294af2f5e17d2c883f9f",
-      "size": 623833
+      "sha256": "a6194f7d69f0a2cfa807166b5e7de4aae3c56ee47adc7e9f03a3b8d576b74895",
+      "size": 624135
     },
     {
       "package": "v2ray",
       "path": "domain/geolocation-!cn.srs",
-      "sha256": "de0de1d2336a4bf8d1eabf93b8e3474e75ee701965ed451bbbb6860d5bc2b9ce",
-      "size": 148539
+      "sha256": "60a4a8a8846adb2651cb6b1f946745ea9ad8726320aa5e5b0ba4d32be03a7cdb",
+      "size": 148651
     },
     {
       "package": "v2ray",
       "path": "domain/geolocation-cn.json",
-      "sha256": "8f52fcfdbc50b19311df6d706366d09d581e6ad817df02fd0e7476822ef2f8d7",
-      "size": 190700
+      "sha256": "076ca40a33c87bc9e40e76df97a7fd4ed1097b8ceb8d9a432ce371557ddf976e",
+      "size": 193387
     },
     {
       "package": "v2ray",
       "path": "domain/geolocation-cn.srs",
-      "sha256": "42e758aa1ef8921985ab7fcff1fa021e13ca66e066ec530ec362343807bfc05a",
-      "size": 40917
+      "sha256": "f135616d1db909c3413dc73a83149f255a2a61496f8e675c5a78f729e45bd804",
+      "size": 41431
     },
     {
       "package": "v2ray",
@@ -87,26 +87,26 @@
     {
       "package": "cn",
       "path": "ip/cn.json",
-      "sha256": "790cd2d84744abfca57fa598a47a94a3b324caa4a3ae57a91a9e721ed9d73493",
-      "size": 198172
+      "sha256": "f34b126d45d9168f6b3e244e33b472bd1dcdaf943f2949ffafe0975960d675a4",
+      "size": 139784
     },
     {
       "package": "cn",
       "path": "ip/cn.srs",
-      "sha256": "e1dcff84a459409cdeac3529f6bfd05416607253d913ffe11a95aa148718a17c",
-      "size": 27494
+      "sha256": "b28188e2530279eb2b61f12c1447281e26440801fd0ebe60a02b5d3913436493",
+      "size": 19888
     },
     {
       "package": "rpglist",
       "path": "ip/l4d2-rpglist.json",
-      "sha256": "d28f97465e23a2d870b1c6c864fd9309cc3a61a02568c555fbf0714bcbb47f0a",
-      "size": 1019
+      "sha256": "a1acba1e0a06e61c2a634ef6fae4b1a89e4220b05be6cc9d6c556aa197113b81",
+      "size": 932
     },
     {
       "package": "rpglist",
       "path": "ip/l4d2-rpglist.srs",
-      "sha256": "e256abc4dd2c11ed557e12d90141fc50fe0502ff3967d92f0636240684ed600b",
-      "size": 192
+      "sha256": "534d475ade002707b80bacadcefe853aaf24eb03dca3d221ccedd66c0907285b",
+      "size": 180
     }
   ],
   "schema": 1
